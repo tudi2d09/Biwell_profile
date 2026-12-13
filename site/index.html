@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Biwell Shot, ginger shot jahe, kunyit, madu, jeruk, dan lemon</title>
+  <meta name="description" content="Biwell Shot membuat ginger shot 60 ml dari jahe, kunyit, madu, jeruk, dan lemon. Baca profil kami, ulasan pelanggan, dan pesan lewat web pemesanan.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Biwell Shot">
+  <meta property="og:description" content="Ginger shot 60 ml dari jahe, kunyit, madu, jeruk, dan lemon.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/geologica-sharp.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#isi">Lewati ke isi</a>
+  <canvas id="panggung" aria-hidden="true"></canvas>
+
+  <header class="nav glass" data-nav>
+    <a class="brand" href="#atas"><img src="logo.webp" width="601" height="168" alt="Biwell Shot, ke atas halaman"></a>
+    <nav class="nav-links" id="menu" aria-label="Utama">
+      <a href="#rasa">Rasa</a>
+      <a href="#tentang">Tentang kami</a>
+      <a href="#ulasan">Ulasan</a>
+      <a href="#saran">Saran</a>
+    </nav>
+    <a class="btn btn-juice btn-small" data-link="order" href="#pesan"><span>Pesan<span class="wide"> sekarang</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="sr">Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 9h16"/><path class="l2" d="M4 15h16"/></svg>
+    </button>
+  </header>
+
+  <main id="isi">
+    <section class="hero" id="atas">
+      <h1 data-gl-heading>
+        <span class="line"><span data-word>Tiga</span> <span data-word>detik</span></span>
+        <span class="line"><span data-word>pedas,</span> <span data-word>lalu</span></span>
+        <span class="line"><span data-word>segar.</span></span>
+      </h1>
+      <div class="hero-foot">
+        <p>Biwell Shot adalah ginger shot 60 ml dari jahe, kunyit, madu, jeruk, dan lemon. Porsinya kecil karena rasanya tidak main-main.</p>
+        <div class="actions">
+          <a class="btn btn-juice" data-link="order" href="#pesan"><span>Pesan sekarang</span></a>
+          <a class="btn btn-glass glass" href="#rasa"><span>Seperti apa rasanya?</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rasa" id="rasa" aria-labelledby="rasa-judul">
+      <div class="rasa-stage">
+        <h2 class="sr" id="rasa-judul">Rasanya, detik demi detik</h2>
+        <ol class="steps">
+          <li class="step is-active">
+            <h3>Detik pertama, <span>lemon.</span></h3>
+            <p>Asamnya datang duluan. Tajam, bersih, dan langsung bikin mata terbuka.</p>
+          </li>
+          <li class="step">
+            <h3>Detik kedua, <span>jeruk.</span></h3>
+            <p>Manis buah dan madunya menahan asam tadi. Napas sebentar, karena habis ini jahenya.</p>
+          </li>
+          <li class="step">
+            <h3>Detik ketiga, <span>jahe.</span></h3>
+            <p>Hangat turun dari tenggorokan ke dada. Pedasnya di sini, dan selesai di sini juga.</p>
+          </li>
+        </ol>
+        <div class="timer glass" role="group" aria-label="Lompat ke detik">
+          <button type="button" aria-pressed="true"><span>1 detik</span></button>
+          <button type="button" aria-pressed="false"><span>2 detik</span></button>
+          <button type="button" aria-pressed="false"><span>3 detik</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="tentang">
+      <div class="about-head">
+        <h2>Kami cuma membuat satu hal, ginger shot.</h2>
+        <p>Satu produk berarti satu resep yang terus diperbaiki, dan tidak ada yang bisa disembunyikan di baliknya.</p>
+      </div>
+
+      <div class="slab glass">
+        <div class="story">
+          <h3>Cerita kami</h3>
+          <p>Biwell berawal dari kebiasaan di dapur. Jahe dan kunyit diparut, diperas bersama jeruk dan lemon, diberi madu, lalu diminum sekali teguk sebelum berangkat. Rasanya kuat, jadi gelasnya selalu kecil.</p>
+          <p>Kebiasaan itu kami pindahkan ke botol kaca supaya bisa ikut ke kantor, ke lapangan, atau menunggu di pintu kulkas. Resepnya tetap pendek. Semua isinya bisa kamu baca di label depan.</p>
+        </div>
+        <div class="process">
+          <h3>Cara kami membuat</h3>
+          <ol>
+            <li><b>Pilih</b><span>Jahe, kunyit, jeruk, dan lemon disortir, lalu dicuci.</span></li>
+            <li><b>Peras</b><span>Diparut dan diperas tanpa dipanaskan.</span></li>
+            <li><b>Saring</b><span>Ampas kasar keluar, baru madu dicampurkan.</span></li>
+            <li><b>Dinginkan</b><span>Masuk botol kaca, lalu langsung ke pendingin.</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="vision">
+        <div>
+          <h3>Visi</h3>
+          <p>Minum yang baik untuk badan jadi semudah membuka pintu kulkas.</p>
+        </div>
+        <div>
+          <h3>Misi</h3>
+          <ul>
+            <li>Memakai bahan yang dikenali semua orang.</li>
+            <li>Menulis komposisi apa adanya.</li>
+            <li>Menjaga porsi kecil supaya selalu habis.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="ulasan">
+      <div class="reviews-side">
+        <h2>Sepedas apa kata mereka?</h2>
+        <p class="score" data-score></p>
+        <div class="heat" role="group" aria-label="Saring ulasan menurut tingkat pedas" data-heat></div>
+        <p class="heat-hint" data-heat-status aria-live="polite"></p>
+        <p class="sample" data-sample hidden>Contoh tampilan. Ulasan asli belum dimasukkan.</p>
+      </div>
+      <div class="reviews-list" data-reviews></div>
+    </section>
+
+    <section class="order" id="pesan">
+      <div class="order-stage">
+        <h2 data-gl-heading><span data-word>Botolnya</span> <span data-word>habis.</span></h2>
+        <div class="order-action">
+          <p>Isi lagi di web pemesanan. Jumlah, alamat, dan jadwal kirim diatur di sana.</p>
+          <div class="actions">
+            <a class="btn btn-juice btn-big" data-link="order" data-refill href="#pesan"><span>Pesan sekarang</span></a>
+            <a class="btn btn-glass glass" data-link="whatsapp" href="#pesan"><span>Tanya lewat WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ask">
+      <div class="faq">
+        <h2>Sebelum kamu teguk</h2>
+        <details>
+          <summary>Kapan waktu minumnya?</summary>
+          <p>Bebas. Banyak yang memilih pagi atau sebelum olahraga. Kalau perutmu sensitif, minum setelah makan.</p>
+        </details>
+        <details>
+          <summary>Diminum langsung atau dicampur?</summary>
+          <p>Kocok, lalu minum langsung. Kalau pedasnya terlalu kuat, campur dengan air hangat atau air soda.</p>
+        </details>
+        <details>
+          <summary>Bagaimana menyimpannya?</summary>
+          <p>Simpan di kulkas dan ikuti tanggal di label. Endapan di dasar botol itu sari jahe dan kunyit, jadi kocok dulu.</p>
+        </details>
+        <details>
+          <summary>Siapa yang sebaiknya bertanya ke dokter dulu?</summary>
+          <p>Kamu yang punya maag, sedang hamil, atau rutin minum obat, terutama pengencer darah. Karena mengandung madu, jangan diberikan ke bayi di bawah 1 tahun.</p>
+        </details>
+      </div>
+
+      <form class="feedback glass" id="saran" novalidate>
+        <h2>Ada saran?</h2>
+        <p class="form-note">Terlalu pedas, kurang asam, botolnya susah dibuka. Tulis apa saja.</p>
+        <fieldset class="kinds">
+          <legend>Tentang apa?</legend>
+          <label><input type="radio" name="kind" value="Saran" checked><span>Saran</span></label>
+          <label><input type="radio" name="kind" value="Ulasan"><span>Ulasan</span></label>
+          <label><input type="radio" name="kind" value="Kerja sama"><span>Kerja sama</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="f-name">Nama</label>
+          <input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-e">
+          <p class="error" id="f-name-e"></p>
+        </div>
+        <div class="field">
+          <label for="f-email">Email <small>(kalau ingin dibalas)</small></label>
+          <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-e">
+          <p class="error" id="f-email-e"></p>
+        </div>
+        <div class="field">
+          <label for="f-message">Pesan</label>
+          <textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-e"></textarea>
+          <p class="error" id="f-message-e"></p>
+        </div>
+        <button class="btn btn-juice" type="submit"><span>Kirim saran</span></button>
+        <p class="form-status" role="status" data-form-status></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer-brand" src="logo-lengkap.webp" width="397" height="400" loading="lazy" alt="Biwell Shot, ginger shot. Goodness in Every Shot.">
+    <nav aria-label="Kaki halaman">
+      <a href="#tentang">Tentang kami</a>
+      <a href="#ulasan">Ulasan</a>
+      <a data-link="order" href="#pesan">Web pemesanan</a>
+      <a data-link="instagram" href="#saran">Instagram</a>
+      <a data-link="whatsapp" href="#saran">WhatsApp</a>
+      <a data-link="email" href="#saran">Email</a>
+    </nav>
+    <p class="legal">© <span data-year>2026</span> Biwell Shot. Minuman, bukan obat.</p>
+  </footer>
+
+  <div class="toast glass" role="status" data-toast hidden></div>
+</body>
+</html>
